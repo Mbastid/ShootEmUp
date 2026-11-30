@@ -1,0 +1,26 @@
+{
+    "projects": {
+        "ShootEmUp": {
+          "additionalDependencies": [
+            "SDL2.lib",
+            "SDL2main.lib",
+            "SDL2_image.lib",
+            "SDL2_ttf.lib"
+          ],
+          "additionalIncludeDirectories": [ "../../lib/SDL2/include", "../../lib/SDL2_image/include", "../../lib/SDL2_ttf/include" ],
+          "additionalLibraryDirectories": [ "../../lib/SDL2/lib/x64", "../../lib/SDL2_image/lib/x64", "../../lib/SDL2_ttf/lib/x64" ],
+            "dependencies": [],
+            "dependents": [],
+            "guid": "7E6C3976-7056-0E69-3C08-6BD901CE2164",
+            "lib": false,
+            "pch": false,
+            "preprocessorDefinitions": [],
+            "vcpkg": false,
+            "window": false
+        }
+    },
+    "solution_guid": "51986F7F-0718-490E-12D8-48A967191FD5",
+    "solution_name": "ShootEmUp",
+    "startup_project": "ShootEmUp",
+    "version": "1.17.4"
+}
